@@ -1,0 +1,5 @@
+Jane Doe
+Computer Science student interested in startups, investing, and product work.
+Built a campus marketplace app used by 300 students.
+Interned at Example Capital supporting market research and financial modeling.
+Python, TypeScript, SQL, Excel.

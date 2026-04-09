@@ -1,0 +1,14 @@
+import './globals.css';
+
+export const metadata = {
+  title: 'Opportunity Agent',
+  description: 'Internship discovery, research, and outreach drafting'
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}

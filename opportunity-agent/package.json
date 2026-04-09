@@ -1,0 +1,21 @@
+{
+  "name": "opportunity-agent",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@8.15.8",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter @opportunity-agent/api dev\" \"pnpm --filter @opportunity-agent/web dev\"",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "db:generate": "pnpm --filter @opportunity-agent/db db:generate",
+    "db:migrate": "pnpm --filter @opportunity-agent/db db:migrate",
+    "db:seed": "pnpm --filter @opportunity-agent/db db:seed",
+    "agent:run": "tsx scripts/orchestrator.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.6.3"
+  }
+}

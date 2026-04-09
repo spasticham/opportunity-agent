@@ -1,0 +1,17 @@
+{
+  "name": "@opportunity-agent/core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "echo 'no tests yet'",
+    "lint": "echo 'no lint configured yet'"
+  },
+  "dependencies": {
+    "@opportunity-agent/types": "workspace:*",
+    "cheerio": "^1.0.0",
+    "fast-xml-parser": "^4.5.0"
+  }
+}

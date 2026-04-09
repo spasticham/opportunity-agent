@@ -1,0 +1,63 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model SearchRun {
+  id          String        @id @default(cuid())
+  userId      String
+  status      String
+  configJson  Json
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  opportunities Opportunity[]
+  leads       Lead[]
+}
+
+model Opportunity {
+  id             String   @id @default(cuid())
+  searchRunId    String
+  organization   String
+  organizationType String
+  title          String
+  location       String?
+  applicationUrl String?
+  sourceUrl      String?
+  outreachOnly   Boolean  @default(false)
+  createdAt      DateTime @default(now())
+  searchRun      SearchRun @relation(fields: [searchRunId], references: [id], onDelete: Cascade)
+}
+
+model Lead {
+  id                     String   @id @default(cuid())
+  searchRunId            String
+  organization           String
+  contactName            String?
+  contactTitle           String?
+  publicEmail            String?
+  fitScore               Float?
+  hallucinationRiskScore Float?
+  explanationJson        Json?
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+  searchRun              SearchRun @relation(fields: [searchRunId], references: [id], onDelete: Cascade)
+  drafts                 Draft[]
+}
+
+model Draft {
+  id                        String   @id @default(cuid())
+  leadId                    String
+  subject                   String
+  body                      String
+  companyFactsUsedJson      Json?
+  peopleFactsUsedJson       Json?
+  opportunityFactsUsedJson  Json?
+  resumeFactsUsedJson       Json?
+  hallucinationRiskScore    Float?
+  createdAt                 DateTime @default(now())
+  lead                      Lead     @relation(fields: [leadId], references: [id], onDelete: Cascade)
+}

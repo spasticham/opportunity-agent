@@ -1,0 +1,30 @@
+{
+  "broadCategories": ["software", "consulting"],
+  "keywords": ["intern", "internship"],
+  "locations": ["Remote"],
+  "organizationTypes": ["startup"],
+  "includeOutreachOnly": true,
+  "graduationYear": 2027,
+  "workAuthorization": "US citizen",
+  "notes": "Add any preferences here",
+  "sources": [],
+  "userProfile": {
+    "fullName": "Jane Doe",
+    "graduationYear": 2027,
+    "major": "Economics and Computer Science",
+    "school": "Example University",
+    "workAuthorization": "US citizen",
+    "targetCategories": ["software", "consulting"],
+    "preferredLocations": ["New York", "Remote"],
+    "rolesWanted": ["software engineering intern", "business analyst intern"],
+    "rolesExcluded": ["senior", "staff", "manager"],
+    "companyTypesPrioritized": ["startups", "consulting firms"],
+    "searchStyle": "selective"
+  },
+  "outreachStyleProfile": {
+    "sampleEmailText": "Hi [Name], I’m reaching out because I’m interested in internship opportunities at [Company]. I’ve worked on [relevant experience], and I’d love to learn more about how your team approaches [relevant topic].",
+    "toneDescriptors": ["concise", "curious", "professional"],
+    "doNotUsePhrases": ["I am passionate about", "dream company"],
+    "notes": "Keep drafts direct and evidence-based"
+  }
+}

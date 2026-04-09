@@ -1,0 +1,29 @@
+{
+  "broadCategories": ["software", "product", "venture_capital"],
+  "keywords": ["intern", "internship", "analyst"],
+  "locations": ["New York", "Remote"],
+  "organizationTypes": ["startup", "venture_capital"],
+  "includeOutreachOnly": true,
+  "graduationYear": 2027,
+  "workAuthorization": "US citizen",
+  "sources": [],
+  "userProfile": {
+    "fullName": "Jane Doe",
+    "graduationYear": 2027,
+    "major": "Economics and Computer Science",
+    "school": "Example University",
+    "workAuthorization": "US citizen",
+    "targetCategories": ["software", "product", "venture_capital"],
+    "preferredLocations": ["New York", "Remote"],
+    "rolesWanted": ["software engineering intern", "product intern", "VC analyst intern"],
+    "rolesExcluded": ["senior", "manager", "director", "staff", "lead", "principal"],
+    "companyTypesPrioritized": ["startups", "VC funds"],
+    "searchStyle": "selective"
+  },
+  "outreachStyleProfile": {
+    "sampleEmailText": "Hi [Name], I'm reaching out because I'm interested in internship opportunities at [Company]. I've built projects in software and product, and I'd love to learn more about your team.",
+    "toneDescriptors": ["concise", "professional", "curious"],
+    "doNotUsePhrases": ["I am passionate about", "dream company"],
+    "notes": "Keep the tone evidence-based and specific"
+  }
+}
