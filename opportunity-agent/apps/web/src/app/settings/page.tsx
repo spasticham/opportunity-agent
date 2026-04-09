@@ -77,7 +77,8 @@ export default function SettingsPage() {
       <Nav />
       <div className="container">
         <h1>Settings</h1>
-        {saved && <div style={{ background: '#d1fae5', color: '#065f46', padding: '8px 16px', borderRadius: 6, marginBottom: 16 }}>Saved successfully.</div>}
+        <p className="subtitle">Configure your profile, search preferences, and outreach style.</p>
+        {saved && <div className="toast">✓ Saved successfully</div>}
 
         <div className="card">
           <h2>Your Profile</h2>
@@ -96,9 +97,9 @@ export default function SettingsPage() {
         <div className="card">
           <h2>Search Preferences</h2>
           <label>Categories</label>
-          <div className="flex" style={{ flexWrap: 'wrap', marginBottom: 8 }}>
+          <div className="flex flex-wrap" style={{ marginBottom: 8 }}>
             {CATEGORIES.map((cat) => (
-              <button key={cat} className={categories.includes(cat) ? 'btn btn-primary' : 'btn btn-outline'} onClick={() => toggleCat(cat)} style={{ marginBottom: 4 }}>{cat}</button>
+              <button key={cat} className={categories.includes(cat) ? 'btn btn-primary' : 'btn btn-outline'} onClick={() => toggleCat(cat)} style={{ marginBottom: 4, padding: '6px 14px', fontSize: '0.8rem' }}>{cat.replace('_', ' ')}</button>
             ))}
           </div>
           <label>Locations (comma-separated)</label>
@@ -109,14 +110,14 @@ export default function SettingsPage() {
           <input type="text" value={rolesExcluded} onChange={(e) => setRolesExcluded(e.target.value)} />
           <label>Search Style</label>
           <select value={searchStyle} onChange={(e) => setSearchStyle(e.target.value)}>
-            <option value="broad">Broad (more results)</option>
-            <option value="selective">Selective (higher quality)</option>
+            <option value="broad">Broad — more results, wider net</option>
+            <option value="selective">Selective — higher quality, tighter filter</option>
           </select>
         </div>
 
         <div className="card">
           <h2>Resume</h2>
-          <label>Paste your resume text below</label>
+          <label>Paste your resume text</label>
           <textarea value={resumeText} onChange={(e) => setResumeText(e.target.value)} placeholder="Paste your resume here..." style={{ minHeight: 200 }} />
         </div>
 
@@ -130,8 +131,8 @@ export default function SettingsPage() {
           <input type="text" value={bannedPhrases} onChange={(e) => setBannedPhrases(e.target.value)} />
         </div>
 
-        <div className="mt-4">
-          <button className="btn btn-success" onClick={handleSave}>Save Config &amp; Resume</button>
+        <div className="mt-4" style={{ marginBottom: 48 }}>
+          <button className="btn btn-success" onClick={handleSave} style={{ padding: '12px 32px', fontSize: '0.95rem' }}>Save Config & Resume</button>
         </div>
       </div>
     </>
